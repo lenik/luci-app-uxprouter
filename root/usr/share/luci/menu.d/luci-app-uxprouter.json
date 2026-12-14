@@ -1,0 +1,13 @@
+{
+	"admin/services/uxprouter": {
+		"title": "UXP Router",
+		"order": 55,
+		"action": {
+			"type": "view",
+			"path": "uxprouter/overview"
+		},
+		"depends": {
+			"acl": [ "luci-app-uxprouter" ]
+		}
+	}
+}

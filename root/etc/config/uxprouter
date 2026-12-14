@@ -1,0 +1,7 @@
+config uxprouter 'main'
+	option enabled '1'
+	option suffix '1'
+	option remote 'kr1'
+	option redir_peer 'uxppeer1_2'
+	option uxpweb_port '4499'
+	option uxpweb_bind '0.0.0.0'

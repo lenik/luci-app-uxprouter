@@ -1,0 +1,11 @@
+{
+	"luci-app-uxprouter": {
+		"description": "Grant access to uxp router settings",
+		"read": {
+			"uci": [ "uxprouter", "shadowsocks-libev" ]
+		},
+		"write": {
+			"uci": [ "uxprouter", "shadowsocks-libev" ]
+		}
+	}
+}
